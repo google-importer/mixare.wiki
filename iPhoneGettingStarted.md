@@ -1,0 +1,1 @@
+https://github.com/eXaLy/mixare-iphone/wiki/How-to-use-Mixare-as-library
