@@ -1,32 +1,32 @@
 Welcome to the mixare wiki!
 manually exported from https://code.google.com/archive/p/mixare/wikis/
 
-/GitRepository.wiki
+[[GitRepository]]
 
-/Roadmap.wiki
+[[Roadmap]]
 
-/UseCasesExplanation.wiki
+[[UseCasesExplanation]]
 
-/MarkerPlacement.wiki
+[[MarkerPlacement]]
 
-/PluginTutorial.wiki
+[[PluginTutorial]]
 
-/iPhoneGettingStarted.wiki
+[[iPhoneGettingStarted]]
 
-/DokuwikiPlugin.wiki
+[[DokuwikiPlugin]]
 
-/DisplayYourOwnData.wiki
+[[DisplayYourOwnData]]
 
-/PhoneModels.wiki
+[[PhoneModels]]
 
-/ChangeLog.wiki
+[[ChangeLog]]
 
-/DevelopmentSprint2010.wiki
+[[DevelopmentSprint2010]]
 
-/iPhonePluginTutorial.wiki
+[[iPhonePluginTutorial]]
 
-/FileResponsibility.wiki
+[[FileResponsibility]]
 
-/GettingStarted.wiki
+[[GettingStarted]]
 
-/iPhoneDisplayData.wiki 
+[[iPhoneDisplayData]]
